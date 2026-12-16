@@ -45,14 +45,18 @@ The assignments cover clustering, classification, data preprocessing, explorator
 ## Repository Structure
 
 ```text
-26201354/
+26901354/
+│
+├── data/
+│   ├── glass.csv
+│   ├── heart.csv
+│   └── winequality-red.csv
 │
 ├── easy.ipynb
 ├── moderate.ipynb
 ├── hard.ipynb
 ├── README.md
 └── requirements.txt
-```
 
 ## Technologies and Libraries
 
